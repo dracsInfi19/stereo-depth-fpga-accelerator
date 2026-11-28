@@ -1,0 +1,34 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+.ipynb_checkpoints/
+
+# Data (not committed)
+data/raw/
+data/processed/
+
+# Simulation outputs
+*.vcd
+*.fst
+*.vvp
+obj_dir/
+sim_build/
+
+# FPGA tool outputs
+*.jou
+*.log
+*.str
+.Xil/
+*.runs/
+*.cache/
+*.hw/
+*.sim/
+*.ip_user_files/
+db/
+incremental_db/
+output_files/
+
+# OS / editor
+.DS_Store
+.vscode/
